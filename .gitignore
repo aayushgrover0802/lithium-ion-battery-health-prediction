@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+predictions.db
+
+battery_features.csv
+
+cleaned_dataset/
+
+.vscode/
+.idea/
+
+.DS_Store
