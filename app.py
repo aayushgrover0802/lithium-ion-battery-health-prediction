@@ -2,7 +2,7 @@ import streamlit as st
 import requests
 import pandas as pd
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://lithium-ion-battery-health-prediction.onrender.com"
 
 st.set_page_config(
     page_title="Battery Health Predictor",
