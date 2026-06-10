@@ -4,6 +4,17 @@ import pandas as pd
 
 API_URL = "https://lithium-ion-battery-health-prediction.onrender.com"
 
+import requests
+
+try:
+    requests.get(
+        "https://lithium-ion-battery-health-prediction.onrender.com",
+        timeout=30
+    )
+except:
+    pass
+
+
 st.set_page_config(
     page_title="Battery Health Predictor",
 )
